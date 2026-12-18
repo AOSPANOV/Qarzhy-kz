@@ -1,0 +1,24 @@
+{
+  "name": "Qarzhy KZ Finance",
+  "short_name": "Qarzhy KZ",
+  "description": "Local-first finance and budget control",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e1726",
+  "theme_color": "#10233f",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233f">
+  <title>Qarzhy KZ — нет соединения</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.6 "Segoe UI", Arial, sans-serif; background: #0e1726; color: #e7edf5; }
+    body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 22px; }
+    main { width: min(100%, 520px); padding: 30px; border: 1px solid #2c3b50; border-radius: 22px; background: #172436; }
+    h1 { margin-top: 0; } p { color: #a3b0c2; }
+    a { display: inline-block; padding: 10px 14px; border-radius: 10px; background: #68dfbd; color: #10233f; text-decoration: none; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Qarzhy KZ</h1>
+    <p id="offline-message">Локальный сервер недоступен. Финансовые данные не сохраняются в офлайн-кэше.</p>
+    <a id="retry-link" href="/">Повторить подключение</a>
+  </main>
+  <script>
+    const messages = {
+      ru: {
+        title: "Qarzhy KZ — нет соединения",
+        message: "Локальный сервер недоступен. Финансовые данные не сохраняются в офлайн-кэше.",
+        retry: "Повторить подключение"
+      },
+      en: {
+        title: "Qarzhy KZ — connection unavailable",
+        message: "The application server is unavailable. Financial records are not stored in the offline cache.",
+        retry: "Try again"
+      },
+      kk: {
+        title: "Qarzhy KZ — байланыс жоқ",
+        message: "Қолданба сервері қолжетімсіз. Қаржы жазбалары офлайн кэште сақталмайды.",
+        retry: "Қайта қосылу"
+      }
+    };
+    const requestedLanguage = new URLSearchParams(location.search).get("lang");
+    const savedLanguage = localStorage.getItem("qarzhy-language");
+    const language = ["ru", "en", "kk"].includes(requestedLanguage)
+      ? requestedLanguage
+      : ["ru", "en", "kk"].includes(savedLanguage) ? savedLanguage : "ru";
+    document.documentElement.lang = language;
+    document.title = messages[language].title;
+    document.getElementById("offline-message").textContent = messages[language].message;
+    const retryLink = document.getElementById("retry-link");
+    retryLink.textContent = messages[language].retry;
+    retryLink.href = "/?lang=" + encodeURIComponent(language);
+  </script>
+</body>
+</html>

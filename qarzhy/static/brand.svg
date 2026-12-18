@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Qarzhy KZ</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10233f"/>
+      <stop offset="1" stop-color="#24527a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(202 48) rotate(135) scale(172)">
+      <stop stop-color="#68dfbd" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#68dfbd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="60" fill="url(#background)"/>
+  <rect width="256" height="256" rx="60" fill="url(#glow)"/>
+  <circle cx="116" cy="112" r="68" fill="none" stroke="#68dfbd" stroke-width="14" stroke-linecap="round" stroke-dasharray="356 72" transform="rotate(-45 116 112)"/>
+  <path d="m164 160 43 43" fill="none" stroke="#68dfbd" stroke-width="18" stroke-linecap="round"/>
+  <path d="M78 145v-26h17v26m12 0V99h17v46m12 0V79h17v66" fill="none" stroke="#f4fbff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m76 106 31-23 20 9 37-38m-18 0h18v18" fill="none" stroke="#f4fbff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
